@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.huishanjob.cn/sitemap.xml
